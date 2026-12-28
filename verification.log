@@ -1,0 +1,9 @@
+p=3 brute n<=200000 checkpoints OK
+p=4 brute n<=200000 checkpoints OK
+p=5 brute n<=200000 checkpoints OK
+p=3 periodic-method checkpoint 10^9 = 608323534 OK
+p=4 periodic-method checkpoint 10^12 = 608456769695 OK
+p=5 periodic-method checkpoint 10^15 = 608589425221826 OK
+12 sampled large blocks (t up to 10^7) periodic-method OK
+negative controls OK
+ALL CHECKS PASS
